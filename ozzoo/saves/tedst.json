@@ -1,0 +1,1290 @@
+{
+  "name": "OzZoo",
+  "budget": 8764.064358218404,
+  "day": 13,
+  "ticket_modifier": 1.0,
+  "food_stock": {
+    "eucalyptus": 46,
+    "grass": 76,
+    "meat": 85,
+    "fish": 20,
+    "insects": 40
+  },
+  "medicine_stock": {
+    "general": 5,
+    "mammal_specialist": 2,
+    "avian": 2,
+    "reptile": 2
+  },
+  "total_revenue": 19749.064358218406,
+  "total_expenses": 32565.0,
+  "animals_died": 0,
+  "animals_born": 1,
+  "total_visitors_served": 399,
+  "species_last_bred_day": {
+    "Kookaburra": 4
+  },
+  "enclosures": {
+    "enc_starter_1": {
+      "enclosure_id": "enc_starter_1",
+      "name": "Bird Paradise",
+      "capacity": 8,
+      "cleanliness": 46,
+      "barrier_level": 0,
+      "habitat_type": "rainforest_aviary",
+      "animal_names": [
+        "Kookie",
+        "Kev",
+        "Sunny"
+      ],
+      "anchor_tile": {
+        "x": 2,
+        "y": 2
+      },
+      "humidity": 70
+    },
+    "enc_reptile_house_1": {
+      "enclosure_id": "enc_reptile_house_1",
+      "name": "Reptile House",
+      "capacity": 6,
+      "cleanliness": 49,
+      "barrier_level": 0,
+      "habitat_type": "reptile_house",
+      "animal_names": [
+        "Gooli",
+        "Py"
+      ],
+      "anchor_tile": {
+        "x": 8,
+        "y": 1
+      },
+      "temperature": 28
+    },
+    "enc_rainforest_aviary_1": {
+      "enclosure_id": "enc_rainforest_aviary_1",
+      "name": "Rainforest Aviary",
+      "capacity": 8,
+      "cleanliness": 68,
+      "barrier_level": 0,
+      "habitat_type": "rainforest_aviary",
+      "animal_names": [
+        "Perch"
+      ],
+      "anchor_tile": {
+        "x": 6,
+        "y": 3
+      },
+      "humidity": 70
+    },
+    "enc_outback_savanna_1": {
+      "enclosure_id": "enc_outback_savanna_1",
+      "name": "Outback Savanna",
+      "capacity": 10,
+      "cleanliness": 41,
+      "barrier_level": 0,
+      "habitat_type": "outback_savanna",
+      "animal_names": [
+        "Ralph",
+        "Wally",
+        "Kerry",
+        "Jill"
+      ],
+      "anchor_tile": {
+        "x": 0,
+        "y": 5
+      },
+      "shade_areas": 4
+    },
+    "enc_eucalyptus_grove_1": {
+      "enclosure_id": "enc_eucalyptus_grove_1",
+      "name": "Eucalyptus Grove",
+      "capacity": 6,
+      "cleanliness": 62,
+      "barrier_level": 0,
+      "habitat_type": "eucalyptus_grove",
+      "animal_names": [
+        "Wheezy",
+        "Lee"
+      ],
+      "anchor_tile": {
+        "x": 4,
+        "y": 5
+      },
+      "tree_count": 12
+    }
+  },
+  "animals": {
+    "Kookie": {
+      "class": "Kookaburra",
+      "name": "Kookie",
+      "age": 4,
+      "species": "Kookaburra",
+      "gender": "male",
+      "health": 100,
+      "hunger": 65,
+      "happiness": 36,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "wingspan": 0.65,
+      "can_fly": true,
+      "laugh_volume": 90
+    },
+    "Kev": {
+      "class": "Kookaburra",
+      "name": "Kev",
+      "age": 4,
+      "species": "Kookaburra",
+      "gender": "female",
+      "health": 100,
+      "hunger": 65,
+      "happiness": 33,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "wingspan": 0.65,
+      "can_fly": true,
+      "laugh_volume": 90
+    },
+    "Gooli": {
+      "class": "Goanna",
+      "name": "Gooli",
+      "age": 2,
+      "species": "Goanna",
+      "gender": "female",
+      "health": 93,
+      "hunger": 60,
+      "happiness": 19,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "is_venomous": false,
+      "climb_speed": 65
+    },
+    "Py": {
+      "class": "CarpetPython",
+      "name": "Py",
+      "age": 2,
+      "species": "CarpetPython",
+      "gender": "male",
+      "health": 84,
+      "hunger": 60,
+      "happiness": 13,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "is_venomous": false,
+      "length_metres": 2.4
+    },
+    "Sunny": {
+      "class": "Kookaburra",
+      "name": "Sunny",
+      "age": 0,
+      "species": "Kookaburra",
+      "gender": "male",
+      "health": 100,
+      "hunger": 60,
+      "happiness": 20,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "wingspan": 0.65,
+      "can_fly": true,
+      "laugh_volume": 90
+    },
+    "Perch": {
+      "class": "WedgeTailedEagle",
+      "name": "Perch",
+      "age": 2,
+      "species": "WedgeTailedEagle",
+      "gender": "male",
+      "health": 100,
+      "hunger": 45,
+      "happiness": 48,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "wingspan": 2.8,
+      "can_fly": true,
+      "hunting_skill": 85
+    },
+    "Ralph": {
+      "class": "Kangaroo",
+      "name": "Ralph",
+      "age": 2,
+      "species": "Kangaroo",
+      "gender": "male",
+      "health": 100,
+      "hunger": 25,
+      "happiness": 50,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "fur_colour": "red-brown",
+      "has_joey": false,
+      "hop_strength": 80
+    },
+    "Wally": {
+      "class": "Wombat",
+      "name": "Wally",
+      "age": 2,
+      "species": "Wombat",
+      "gender": "male",
+      "health": 100,
+      "hunger": 25,
+      "happiness": 50,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "fur_colour": "brown",
+      "burrow_depth": 3
+    },
+    "Kerry": {
+      "class": "Wombat",
+      "name": "Kerry",
+      "age": 2,
+      "species": "Wombat",
+      "gender": "female",
+      "health": 100,
+      "hunger": 25,
+      "happiness": 50,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "fur_colour": "brown",
+      "burrow_depth": 3
+    },
+    "Jill": {
+      "class": "Kangaroo",
+      "name": "Jill",
+      "age": 2,
+      "species": "Kangaroo",
+      "gender": "female",
+      "health": 100,
+      "hunger": 25,
+      "happiness": 50,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "fur_colour": "red-brown",
+      "has_joey": false,
+      "hop_strength": 80
+    },
+    "Wheezy": {
+      "class": "Koala",
+      "name": "Wheezy",
+      "age": 2,
+      "species": "Koala",
+      "gender": "male",
+      "health": 100,
+      "hunger": 60,
+      "happiness": 50,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "fur_colour": "grey",
+      "sleep_hours": 20
+    },
+    "Lee": {
+      "class": "Koala",
+      "name": "Lee",
+      "age": 2,
+      "species": "Koala",
+      "gender": "female",
+      "health": 100,
+      "hunger": 60,
+      "happiness": 60,
+      "is_alive": true,
+      "is_sick": false,
+      "sick_days": 0,
+      "fur_colour": "grey",
+      "sleep_hours": 20
+    }
+  },
+  "keepers": {
+    "keeper_mission": {
+      "employee_id": "keeper_mission",
+      "name": "Terri Irwin",
+      "specialty": "MAMMAL_EXPERT",
+      "assigned_enclosures": [],
+      "actions_today": 0
+    }
+  },
+  "map_grid": [
+    [
+      {
+        "x": 0,
+        "y": 0,
+        "tile_type": "scenery",
+        "item_id": "tree",
+        "enclosure_id": null
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 0,
+        "y": 4,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 0,
+        "y": 5,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_outback",
+        "enclosure_id": "enc_outback_savanna_1"
+      },
+      {
+        "x": 0,
+        "y": 6,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_outback",
+        "enclosure_id": "enc_outback_savanna_1"
+      },
+      {
+        "x": 0,
+        "y": 7,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 0,
+        "y": 8,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 0,
+        "y": 9,
+        "tile_type": "scenery",
+        "item_id": "tree",
+        "enclosure_id": null
+      }
+    ],
+    [
+      {
+        "x": 1,
+        "y": 0,
+        "tile_type": "scenery",
+        "item_id": "bush",
+        "enclosure_id": null
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 1,
+        "y": 4,
+        "tile_type": "scenery",
+        "item_id": "tree",
+        "enclosure_id": null
+      },
+      {
+        "x": 1,
+        "y": 5,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_outback",
+        "enclosure_id": "enc_outback_savanna_1"
+      },
+      {
+        "x": 1,
+        "y": 6,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_outback",
+        "enclosure_id": "enc_outback_savanna_1"
+      },
+      {
+        "x": 1,
+        "y": 7,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 1,
+        "y": 8,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 1,
+        "y": 9,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      }
+    ],
+    [
+      {
+        "x": 2,
+        "y": 0,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_aviary",
+        "enclosure_id": "enc_starter_1"
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_aviary",
+        "enclosure_id": "enc_starter_1"
+      },
+      {
+        "x": 2,
+        "y": 4,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 2,
+        "y": 5,
+        "tile_type": "scenery",
+        "item_id": "rock",
+        "enclosure_id": null
+      },
+      {
+        "x": 2,
+        "y": 6,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 2,
+        "y": 7,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 2,
+        "y": 8,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 2,
+        "y": 9,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      }
+    ],
+    [
+      {
+        "x": 3,
+        "y": 0,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 3,
+        "y": 1,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 3,
+        "y": 2,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_aviary",
+        "enclosure_id": "enc_starter_1"
+      },
+      {
+        "x": 3,
+        "y": 3,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_aviary",
+        "enclosure_id": "enc_starter_1"
+      },
+      {
+        "x": 3,
+        "y": 4,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 3,
+        "y": 5,
+        "tile_type": "scenery",
+        "item_id": "water",
+        "enclosure_id": null
+      },
+      {
+        "x": 3,
+        "y": 6,
+        "tile_type": "scenery",
+        "item_id": "tree",
+        "enclosure_id": null
+      },
+      {
+        "x": 3,
+        "y": 7,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 3,
+        "y": 8,
+        "tile_type": "shop",
+        "item_id": "food-stall",
+        "enclosure_id": null
+      },
+      {
+        "x": 3,
+        "y": 9,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      }
+    ],
+    [
+      {
+        "x": 4,
+        "y": 0,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 4,
+        "y": 1,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 4,
+        "y": 2,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 4,
+        "y": 3,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 4,
+        "y": 4,
+        "tile_type": "scenery",
+        "item_id": "tree",
+        "enclosure_id": null
+      },
+      {
+        "x": 4,
+        "y": 5,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_koala",
+        "enclosure_id": "enc_eucalyptus_grove_1"
+      },
+      {
+        "x": 4,
+        "y": 6,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_koala",
+        "enclosure_id": "enc_eucalyptus_grove_1"
+      },
+      {
+        "x": 4,
+        "y": 7,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 4,
+        "y": 8,
+        "tile_type": "shop",
+        "item_id": "ticket-booth",
+        "enclosure_id": null
+      },
+      {
+        "x": 4,
+        "y": 9,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      }
+    ],
+    [
+      {
+        "x": 5,
+        "y": 0,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 5,
+        "y": 1,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 5,
+        "y": 2,
+        "tile_type": "scenery",
+        "item_id": "flowers",
+        "enclosure_id": null
+      },
+      {
+        "x": 5,
+        "y": 3,
+        "tile_type": "scenery",
+        "item_id": "flowers",
+        "enclosure_id": null
+      },
+      {
+        "x": 5,
+        "y": 4,
+        "tile_type": "scenery",
+        "item_id": "tree",
+        "enclosure_id": null
+      },
+      {
+        "x": 5,
+        "y": 5,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_koala",
+        "enclosure_id": "enc_eucalyptus_grove_1"
+      },
+      {
+        "x": 5,
+        "y": 6,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_koala",
+        "enclosure_id": "enc_eucalyptus_grove_1"
+      },
+      {
+        "x": 5,
+        "y": 7,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 5,
+        "y": 8,
+        "tile_type": "shop",
+        "item_id": "bench",
+        "enclosure_id": null
+      },
+      {
+        "x": 5,
+        "y": 9,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      }
+    ],
+    [
+      {
+        "x": 6,
+        "y": 0,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 6,
+        "y": 1,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 6,
+        "y": 2,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 6,
+        "y": 3,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_aviary",
+        "enclosure_id": "enc_rainforest_aviary_1"
+      },
+      {
+        "x": 6,
+        "y": 4,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_aviary",
+        "enclosure_id": "enc_rainforest_aviary_1"
+      },
+      {
+        "x": 6,
+        "y": 5,
+        "tile_type": "scenery",
+        "item_id": "tree",
+        "enclosure_id": null
+      },
+      {
+        "x": 6,
+        "y": 6,
+        "tile_type": "scenery",
+        "item_id": "water",
+        "enclosure_id": null
+      },
+      {
+        "x": 6,
+        "y": 7,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 6,
+        "y": 8,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 6,
+        "y": 9,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      }
+    ],
+    [
+      {
+        "x": 7,
+        "y": 0,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 7,
+        "y": 1,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 7,
+        "y": 2,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 7,
+        "y": 3,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_aviary",
+        "enclosure_id": "enc_rainforest_aviary_1"
+      },
+      {
+        "x": 7,
+        "y": 4,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_aviary",
+        "enclosure_id": "enc_rainforest_aviary_1"
+      },
+      {
+        "x": 7,
+        "y": 5,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 7,
+        "y": 6,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 7,
+        "y": 7,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 7,
+        "y": 8,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 7,
+        "y": 9,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      }
+    ],
+    [
+      {
+        "x": 8,
+        "y": 0,
+        "tile_type": "scenery",
+        "item_id": "bush",
+        "enclosure_id": null
+      },
+      {
+        "x": 8,
+        "y": 1,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_reptile",
+        "enclosure_id": "enc_reptile_house_1"
+      },
+      {
+        "x": 8,
+        "y": 2,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_reptile",
+        "enclosure_id": "enc_reptile_house_1"
+      },
+      {
+        "x": 8,
+        "y": 3,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 8,
+        "y": 5,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 8,
+        "y": 6,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 8,
+        "y": 7,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 8,
+        "y": 8,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 8,
+        "y": 9,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      }
+    ],
+    [
+      {
+        "x": 9,
+        "y": 0,
+        "tile_type": "scenery",
+        "item_id": "tree",
+        "enclosure_id": null
+      },
+      {
+        "x": 9,
+        "y": 1,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_reptile",
+        "enclosure_id": "enc_reptile_house_1"
+      },
+      {
+        "x": 9,
+        "y": 2,
+        "tile_type": "enclosure",
+        "item_id": "enclosure_reptile",
+        "enclosure_id": "enc_reptile_house_1"
+      },
+      {
+        "x": 9,
+        "y": 3,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 9,
+        "y": 4,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 9,
+        "y": 5,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 9,
+        "y": 6,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 9,
+        "y": 7,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 9,
+        "y": 8,
+        "tile_type": "empty",
+        "item_id": null,
+        "enclosure_id": null
+      },
+      {
+        "x": 9,
+        "y": 9,
+        "tile_type": "scenery",
+        "item_id": "tree",
+        "enclosure_id": null
+      }
+    ]
+  ],
+  "current_mission": {
+    "mission_id": "mission_build_enclosures_5740",
+    "mission_type": "build_enclosures",
+    "title": "Expand the Park",
+    "description": "Build 1 new enclosure(s) within 9 days.",
+    "target_value": 1,
+    "current_progress": 0,
+    "duration_days": 9,
+    "days_remaining": 8,
+    "target_animal": null,
+    "reward": {
+      "money": 2200.0,
+      "reputation": 11,
+      "description": "$2,200 and 11 reputation points"
+    },
+    "is_complete": false,
+    "is_failed": false,
+    "custom_data": {
+      "baseline_enclosures": 5
+    }
+  },
+  "active_missions": [
+    {
+      "mission_id": "mission_build_enclosures_5740",
+      "mission_type": "build_enclosures",
+      "title": "Expand the Park",
+      "description": "Build 1 new enclosure(s) within 9 days.",
+      "target_value": 1,
+      "current_progress": 0,
+      "duration_days": 9,
+      "days_remaining": 8,
+      "target_animal": null,
+      "reward": {
+        "money": 2200.0,
+        "reputation": 11,
+        "description": "$2,200 and 11 reputation points"
+      },
+      "is_complete": false,
+      "is_failed": false,
+      "custom_data": {
+        "baseline_enclosures": 5
+      }
+    }
+  ],
+  "consecutive_happy_days": {
+    "Kev": 0,
+    "Kookie": 0,
+    "Gooli": 0,
+    "Py": 0,
+    "Sunny": 0,
+    "Perch": 0,
+    "Wally": 0,
+    "Jill": 0,
+    "Kerry": 0,
+    "Ralph": 0,
+    "Lee": 0,
+    "Wheezy": 0
+  },
+  "predation_risk_by_platypus": {},
+  "predation_risk_by_possum": {},
+  "predation_risk_by_reptile_prey": {},
+  "outback_predation_risk_by_prey": {},
+  "reviews": [
+    {
+      "visitor_name": "Ryan M.",
+      "rating": 5,
+      "comment": "Wonderful zoo! The Kookaburra was adorable and looked very happy!",
+      "day": 2
+    },
+    {
+      "visitor_name": "Evelyn A.",
+      "rating": 4,
+      "comment": "Solid visit. Most animals looked happy and healthy.",
+      "day": 2
+    },
+    {
+      "visitor_name": "Amelia N.",
+      "rating": 4,
+      "comment": "Nice zoo! The Kookaburra was fascinating to watch.",
+      "day": 2
+    },
+    {
+      "visitor_name": "Amelia N.",
+      "rating": 3,
+      "comment": "Mixed feelings. Some enclosures could use more attention.",
+      "day": 2
+    },
+    {
+      "visitor_name": "John D.",
+      "rating": 4,
+      "comment": "Good experience overall. The animals seem well-maintained.",
+      "day": 3
+    },
+    {
+      "visitor_name": "Mia H.",
+      "rating": 4,
+      "comment": "Pretty good! The Kookaburra was entertaining.",
+      "day": 3
+    },
+    {
+      "visitor_name": "Ryan M.",
+      "rating": 2,
+      "comment": "Sad to see the Carpetpython in such a state.",
+      "day": 4
+    },
+    {
+      "visitor_name": "Ryan M.",
+      "rating": 3,
+      "comment": "Fair visit. The Kookaburra could be healthier.",
+      "day": 4
+    },
+    {
+      "visitor_name": "Andrew K.",
+      "rating": 5,
+      "comment": "Perfect day out! The animals are clearly loved and cared for here.",
+      "day": 4
+    },
+    {
+      "visitor_name": "Nicholas T.",
+      "rating": 4,
+      "comment": "Good experience overall. The animals seem well-maintained.",
+      "day": 4
+    },
+    {
+      "visitor_name": "Olivia W.",
+      "rating": 5,
+      "comment": "Wonderful zoo! The Kookaburra was adorable and looked very happy!",
+      "day": 5
+    },
+    {
+      "visitor_name": "Sarah M.",
+      "rating": 4,
+      "comment": "Really enjoyed it. The Kookaburra looked healthy and active.",
+      "day": 5
+    },
+    {
+      "visitor_name": "Abigail K.",
+      "rating": 4,
+      "comment": "Solid visit. Most animals looked happy and healthy.",
+      "day": 6
+    },
+    {
+      "visitor_name": "Joseph P.",
+      "rating": 3,
+      "comment": "Disappointed with the overall condition of the zoo.",
+      "day": 6
+    },
+    {
+      "visitor_name": "Daniel V.",
+      "rating": 4,
+      "comment": "Good experience overall. The animals seem well-maintained.",
+      "day": 6
+    },
+    {
+      "visitor_name": "Michael B.",
+      "rating": 4,
+      "comment": "Great visit! The Goanna was lovely to see.",
+      "day": 6
+    },
+    {
+      "visitor_name": "Emily R.",
+      "rating": 3,
+      "comment": "Fair visit. The Kookaburra could be healthier.",
+      "day": 6
+    },
+    {
+      "visitor_name": "Sarah M.",
+      "rating": 4,
+      "comment": "Outstanding! You can see the love and care in every enclosure!",
+      "day": 7
+    },
+    {
+      "visitor_name": "John D.",
+      "rating": 2,
+      "comment": "Not great. Several animals including the Goanna seemed poorly cared for.",
+      "day": 7
+    },
+    {
+      "visitor_name": "Matthew J.",
+      "rating": 3,
+      "comment": "So many animals looked unhappy. This zoo needs serious improvement.",
+      "day": 8
+    },
+    {
+      "visitor_name": "Olivia W.",
+      "rating": 4,
+      "comment": "Enjoyed our time here. The animals are in good shape.",
+      "day": 9
+    },
+    {
+      "visitor_name": "Ella D.",
+      "rating": 4,
+      "comment": "Nice zoo! The Goanna was fascinating to watch.",
+      "day": 9
+    },
+    {
+      "visitor_name": "Joshua G.",
+      "rating": 4,
+      "comment": "Good experience overall. The animals seem well-maintained.",
+      "day": 10
+    },
+    {
+      "visitor_name": "Evelyn A.",
+      "rating": 4,
+      "comment": "Outstanding! You can see the love and care in every enclosure!",
+      "day": 10
+    },
+    {
+      "visitor_name": "Emily R.",
+      "rating": 2,
+      "comment": "Poor conditions. The Wombat looked miserable.",
+      "day": 10
+    },
+    {
+      "visitor_name": "Olivia W.",
+      "rating": 3,
+      "comment": "Okay, but improvements needed. The Kangaroo looked stressed.",
+      "day": 10
+    },
+    {
+      "visitor_name": "Daniel V.",
+      "rating": 2,
+      "comment": "Many enclosures need attention. The animals deserve better.",
+      "day": 10
+    },
+    {
+      "visitor_name": "James T.",
+      "rating": 2,
+      "comment": "Not great. Several animals including the Koala seemed poorly cared for.",
+      "day": 11
+    },
+    {
+      "visitor_name": "Joseph P.",
+      "rating": 3,
+      "comment": "Fair visit. The Wombat could be healthier.",
+      "day": 12
+    },
+    {
+      "visitor_name": "Christopher R.",
+      "rating": 2,
+      "comment": "Several animals appeared neglected. Very concerning.",
+      "day": 12
+    }
+  ],
+  "reputation": 49.6,
+  "feeding_frenzy_pool_day": 12,
+  "feeding_frenzy_attempts_total": 39,
+  "feeding_frenzy_attempts_remaining": 39,
+  "feeding_frenzy_last_played_day_by_animal": {
+    "Kookie": 4,
+    "Kev": 4,
+    "Py": 5,
+    "Gooli": 5,
+    "Perch": 7
+  }
+}
